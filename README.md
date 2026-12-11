@@ -6,7 +6,7 @@
 ## What Counts as a "Real-Life Project"
 - Solves an actual problem for myself, classmates/clubs, local businesses/community, or a real workflow (not just a tutorial clone).
 - Shipped and usable with proof, a demo, a link, or a tangible artifact.
-- Scoped across **micro-builds** (1–3 days), **standard builds** (1–2 weeks), and **flagship builds** (3–6 weeks).
+- Scoped across **micro-builds** (1–3 days), **standard builds** (1–2 weeks), and **flagship builds** (3–6 weeks). 
 
 ## Project Tracks
 1. Campus & Student Life
