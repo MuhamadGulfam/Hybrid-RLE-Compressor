@@ -20,9 +20,3 @@
 - **What You Built & Stack/Tools Used:**
 - **Proof / Link / Demo:**
 - **One Lesson Learned:**
-
-## Master Project Log (`#001` – `#100`)
-
-| # | Project Name | Track | Who It Helps | Status | Proof / Link |
-|---|---|---|---|---|---|
-| 001 | _TBD — First 1–3 day build_ | _TBD_ | _TBD_ | Planned | — |
